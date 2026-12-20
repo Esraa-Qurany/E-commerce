@@ -2,9 +2,9 @@ import axios from "axios";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { baseUrl } from "../../../constant/conastant";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import toast, { Toaster } from "react-hot-toast";
-import { useEffect, useState } from "react";
+import {useState } from "react";
 
 export default function ResetPassword() {
   document.title = "Reset Password";
@@ -58,7 +58,7 @@ export default function ResetPassword() {
         className="container mx-auto p-5 pt-36"
       >
         <h1 className="text-3xl mb-5 text-gray-700">
-          reset your account password :
+          Reset your account password :
         </h1>
         <div className="mb-5">
           <label
@@ -73,9 +73,9 @@ export default function ResetPassword() {
             name="email"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.email && formik.errors.email}
           </p>
         </div>
@@ -92,9 +92,9 @@ export default function ResetPassword() {
             name="newPassword"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.newPassword && formik.errors.newPassword}
           </p>
         </div>
@@ -102,14 +102,14 @@ export default function ResetPassword() {
           {!loading ? (
             <button
               type="submit"
-              className=" text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-400 dark:hover:bg-green-500 dark:focus:ring-green-600"
+              className=" text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg text-sm w-full transition-all duration-400 sm:w-auto px-5 py-2.5 text-center"
             >
               Reset Password
             </button>
           ) : (
             <button
               type="button"
-              className=" text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-400 dark:hover:bg-green-500 dark:focus:ring-green-600"
+              className=" text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg text-sm w-full transition-all duration-400 sm:w-auto px-5 py-2.5 text-center"
               disabled
             >
               Reset Password <i className="fa-solid fa-spinner fa-spin"></i>

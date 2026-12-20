@@ -60,7 +60,7 @@ export default function Cart() {
   return (
     <div className="pt-36 container md:px-15 mx-auto">
       <Toaster position="top-right" reverseOrder={false} />
-      <div className="bg-gray-100 rounded-md p-10">
+      <div className="bg-violet-50 rounded-md p-10">
         <div className="flex justify-between items-center pb-5">
           <h3 className="text-3xl font-medium">Cart Shop</h3>
           {loading ? (
@@ -82,13 +82,13 @@ export default function Cart() {
             <div className="flex justify-between items-center text-xl font-medium pb-5">
               <h3>
                 Total price :
-                <span className="text-green-400 ps-1">
+                <span className="text-violet-600 ps-1">
                   {cartDetails?.data?.totalCartPrice}
                 </span>
               </h3>
               <p>
                 Total number of items :
-                <span className="text-green-400 ps-1">
+                <span className="text-violet-600 ps-1">
                   {cartDetails?.numOfCartItems}
                 </span>
               </p>
@@ -104,7 +104,7 @@ export default function Cart() {
                     src={product?.product?.imageCover}
                     alt={product?.product?.title}
                   />
-                  <div>
+                  <div className="text-center md:text-left pb-3">
                     <h3 className="text-xl font-medium py-2">
                       {product?.product?.title}
                     </h3>
@@ -122,7 +122,7 @@ export default function Cart() {
                     onClick={() =>
                       updateItem(product.product._id, product.count - 1)
                     }
-                    className=" border border-green-400 rounded-md text-xl px-3 py-1.5"
+                    className=" text-violet-600 border border-violet-600 hover:bg-violet-100 rounded-md text-xl px-3 py-1.5"
                   >
                     -
                   </button>
@@ -131,7 +131,7 @@ export default function Cart() {
                     onClick={() =>
                       updateItem(product.product._id, product.count + 1)
                     }
-                    className=" border border-green-400 rounded-md text-xl px-3 py-1.5 "
+                    className=" text-violet-600 border border-violet-600 hover:bg-violet-100 rounded-md text-xl px-3 py-1.5 "
                   >
                     +
                   </button>
@@ -141,7 +141,7 @@ export default function Cart() {
             <div className="flex justify-center">
               <button
                 onClick={() => deleteCart()}
-                className="border border-green-400 rounded-md text-xl mt-5 px-5 py-2.5"
+                className=" text-violet-600 border border-violet-600 hover:bg-violet-100 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg  w-full transition-all duration-400 sm:w-auto px-5 py-3 mt-10 text-center"
               >
                 Clear your Cart
               </button>

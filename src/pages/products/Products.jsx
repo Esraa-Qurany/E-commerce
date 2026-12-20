@@ -5,9 +5,7 @@ import { useEffect, useState } from "react";
 import ProductSkeleton from "../../component/productCard/ProductSkeleton";
 
 export default function Products() {
-
-    document.title = "Products";
-
+  document.title = "Products";
 
   const [allProductData, setAllProductData] = useState([]);
   const [search, setSearch] = useState(" ");
@@ -27,18 +25,22 @@ export default function Products() {
   useEffect(() => {
     getAllProduct();
   }, []);
-
   return (
     <div className="container mx-auto">
-      <div className="flex justify-center pt-20 py-5">
+      <div className="pt-32 flex items-start pl-5 md:pl-0">
+        <div className="h-8 w-1.5 bg-gradient-to-b mr-2 from-violet-300 to-violet-800 rounded-full"></div>
+
+        <h2 className="text-3xl">Shop By Product</h2>
+      </div>
+      <div className=" pt-10 pb-20 px-5 md:px-0">
         <input
           onChange={(e) => setSearch(e.target.value)}
           type="search"
-          className="w-3/4 border-gray-300 rounded-md outline-green-400 focus:border-green-400 active:border-green-400 focus:ring-green-500 "
+          className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           placeholder="search..."
         />
       </div>
-      <div className="p-2 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div className="p-2 grid md:grid-cols-2 lg:grid-cols-5 gap-5">
         {loading
           ? Array.from({ length: 20 }, (_, i) => <ProductSkeleton key={i} />)
           : allProductData

@@ -4,7 +4,7 @@ import { baseUrl } from "../../../constant/conastant";
 import * as Yup from "yup";
 import { useNavigate } from "react-router-dom";
 import toast, { Toaster } from "react-hot-toast";
-import { useEffect, useState } from "react";
+import {  useState } from "react";
 
 export default function Register() {
   document.title = "Register";
@@ -92,9 +92,9 @@ export default function Register() {
             name="name"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.name && formik.errors.name}
           </p>
         </div>
@@ -111,9 +111,9 @@ export default function Register() {
             name="email"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.email && formik.errors.email}
           </p>
         </div>
@@ -130,9 +130,9 @@ export default function Register() {
             name="password"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.password && formik.errors.password}
           </p>
         </div>
@@ -149,9 +149,9 @@ export default function Register() {
             name="rePassword"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.rePassword && formik.errors.rePassword}
           </p>
         </div>
@@ -168,9 +168,9 @@ export default function Register() {
             name="phone"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className=" text-red-600 text-sm ps-2">
+          <p className=" text-red-600 text-sm ps-2 pt-2">
             {formik.touched.phone && formik.errors.phone}
           </p>
         </div>
@@ -178,14 +178,14 @@ export default function Register() {
           {!loading ? (
             <button
               type="submit"
-              className=" text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-400 dark:hover:bg-green-500 dark:focus:ring-green-600"
+              className=" text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg text-sm w-full transition-all duration-400 sm:w-auto px-5 py-2.5 text-center"
             >
               Register Now
             </button>
           ) : (
             <button
               type="button"
-              className=" text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-400 dark:hover:bg-green-500 dark:focus:ring-green-600"
+              className=" text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg text-sm w-full transition-all duration-400 sm:w-auto px-5 py-2.5 text-center"
               disabled
             >
               Register Now<i className="fa-solid fa-spinner fa-spin"></i>

@@ -4,7 +4,7 @@ export default function BrandSkeleton() {
       role="status"
       className="max-w-sm border border-gray-200 rounded-xl shadow-sm animate-pulse md:p-6 dark:border-gray-700"
     >
-      <div className="flex items-center justify-center h-44 mb-4 bg-gray-300 rounded-sm ">
+      <div className="flex items-center justify-center h-28 mb-4 bg-gray-300 rounded-sm ">
         <svg
           className="w-10 h-10 text-gray-200 "
           aria-hidden="true"

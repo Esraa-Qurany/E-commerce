@@ -1,6 +1,7 @@
 import axios from "axios";
 import { createContext, useEffect, useState } from "react";
 import { baseUrl } from "../constant/conastant";
+import PropTypes from "prop-types";
 
 export const cartContext = createContext();
 export default function CartContextProvider({ children }) {
@@ -125,3 +126,6 @@ export default function CartContextProvider({ children }) {
     </cartContext.Provider>
   );
 }
+CartContextProvider.propTypes = {
+  children: PropTypes.node.isRequired,
+};

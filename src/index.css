@@ -3,7 +3,11 @@
 @tailwind utilities;
 
 .active {
-  @apply text-green-500;
+  @apply text-violet-600;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
 }
 
 

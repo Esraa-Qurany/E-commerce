@@ -15,17 +15,21 @@ import CheckOut from "../pages/CheckOut/CheckOut";
 import Orders from "../pages/Orders/Orders";
 import VerifyCode from "../pages/Auth/Verifycode/VerifyCode";
 import ForgetPassword from "../pages/Auth/ForgetPassword/ForgetPassword";
-import ResetPassword from '../pages/Auth/ResetPassword/ResetPassword';
-import Error from '../pages/error/Error';
+import ResetPassword from "../pages/Auth/ResetPassword/ResetPassword";
+import Error from "../pages/error/Error";
+import WishlistContextProvider from "../Context/WishlistContext";
+
 
 export const routing = [
   {
     path: "/",
-    element: (
-      <UserContextProvider>
+     element: (
+    <UserContextProvider>
+      <WishlistContextProvider>
         <Layout />
-      </UserContextProvider>
-    ),
+      </WishlistContextProvider>
+    </UserContextProvider>
+  ),
     children: [
       {
         index: true,

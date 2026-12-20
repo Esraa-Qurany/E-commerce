@@ -34,7 +34,7 @@ export default function Login() {
       toast.dismiss(loadingToster);
       setToken(data.token);
       localStorage.setItem("token", data.token);
-      navigate("/");
+      navigate("/home");
     } catch (errors) {
       setLoading(false);
       if (errors?.response.data.errors) {
@@ -78,9 +78,9 @@ export default function Login() {
             name="email"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.email && formik.errors.email}
           </p>
         </div>
@@ -97,21 +97,21 @@ export default function Login() {
             name="password"
             onChange={formik.handleChange}
             onBlur={formik.handleBlur}
-            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-green-500 dark:focus:border-green-500"
+            className="bg-gray-50 border border-gray-300 text-gray-700 text-sm rounded-lg focus:ring-violet-600 focus:border-violet-600 focus:shadow-sm focus:shadow-violet-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-violet-600 dark:focus:border-violet-600"
           />
-          <p className="text-red-600 text-sm ps-2">
+          <p className="text-red-600 text-sm ps-2 pt-2">
             {formik.touched.password && formik.errors.password}
           </p>
         </div>
         <div className="flex flex-col md:flex-row justify-between">
           <Link to="/ForgetPassword">
-            <p className="text-xl pb-3 font-medium hover:text-green-500">
-              forget your password ?
+            <p className="text-xl pb-3 font-medium hover:text-violet-600 transition-all duration-400">
+              Forget your password ?
             </p>
           </Link>
           {loading ? (
             <Button
-              className="text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto text-center"
+              className="text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto text-center"
               isProcessing
             >
               Login
@@ -119,7 +119,7 @@ export default function Login() {
           ) : (
             <button
               type="submit"
-              className=" text-white bg-green-500 hover:bg-green-600 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center"
+              className=" text-white bg-violet-600 hover:bg-violet-700 focus:ring-4 focus:outline-none focus:ring-violet-300 font-medium rounded-lg text-sm w-full transition-all duration-400 sm:w-auto px-5 py-2.5 text-center"
             >
               Login
             </button>

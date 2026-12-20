@@ -27,7 +27,7 @@ export default function Categories() {
 
   return (
     <div className="container mx-auto pt-28 ">
-      <div className="p-2 grid sm:grid-cols-3 gap-5">
+      <div className="p-2 grid sm:grid-cols-5 gap-5">
         {loading
           ? Array.from({ length: 10 }, (_, i) => <CategorySkeleton key={i} />)
           : allProductData.map((categoryData) => (
