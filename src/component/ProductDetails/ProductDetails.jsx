@@ -136,7 +136,7 @@ export default function ProductDetails() {
       {loading ? (
         <ProductDetailsSkeleton />
       ) : productData ? (
-        <div className="flex flex-col justify-around items-center md:flex-row pt-28 px-5 md:px-0">
+        <div className="flex flex-col justify-around md:gap-10 items-center md:flex-row pt-28 px-5 md:px-0">
           <div className=" border py-5 px-14 rounded-xl">
             <Swiper
               effect="cards"
